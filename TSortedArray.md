@@ -35,13 +35,13 @@ type
   generic TSortedArray<T, BinaryCompareFunctor> = class
 ```
 
-BinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/isemenkov/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two array items in sort and search functions.
+BinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two array items in sort and search functions.
 
 
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise T. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise T. 
 
 ```pascal
 uses
@@ -350,7 +350,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TSortedArray values using `in` operator. Each value would present as [TSortedArray.TIterator](https://github.com/isemenkov/libpasc-algorithms/blob/master/source/container.sortedarray.pas) object.
+It is possible to iterate for TSortedArray values using `in` operator. Each value would present as [TSortedArray.TIterator](https://github.com/LordVampir1983/libpasc-algorithms/blob/master/source/container.sortedarray.pas) object.
 
 ```pascal
 uses
@@ -363,7 +363,7 @@ type
   end;
 ```
 
-[TBidirectionalIterator](https://github.com/isemenkov/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
+[TBidirectionalIterator](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
 
 ###### Example
 
