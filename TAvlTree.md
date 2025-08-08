@@ -31,11 +31,11 @@ type
   generic TAvlTree<K, V, KeyBinaryCompareFunctor> = class
 ```
 
-KeyBinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/isemenkov/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two keys.
+KeyBinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two keys.
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise V. 
 
 ```pascal
 uses
@@ -268,7 +268,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TAvlTree values using `in` operator. Each value would present as [TAvlTree.TIterator](https://github.com/isemenkov/libpasc-algorithms/blob/master/source/container.avltree.pas) object.
+It is possible to iterate for TAvlTree values using `in` operator. Each value would present as [TAvlTree.TIterator](https://github.com/LordVampir1983/libpasc-algorithms/blob/master/source/container.avltree.pas) object.
 
 ```pascal
 uses
@@ -282,7 +282,7 @@ type
   end;
 ```
 
-[TBidirectionalIterator](https://github.com/isemenkov/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
+[TBidirectionalIterator](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
 
 ###### Example
 
