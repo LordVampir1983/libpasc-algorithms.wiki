@@ -8,19 +8,19 @@ libPasC-Algorithms is delphi and object pascal library of common data structures
   * [Usage](#usage)
   * [Testing](#testing)
   * [Containers](#conteiners)
-    * [TArrayList](https://github.com/isemenkov/libpasc-algorithms/wiki/TArrayList)
-    * [TMultiArray](https://github.com/isemenkov/libpasc-algorithms/wiki/TMultiArray)
-    * [TSortedArray](https://github.com/isemenkov/libpasc-algorithms/wiki/TSortedArray)
-    * [TList](https://github.com/isemenkov/libpasc-algorithms/wiki/TList)
-    * [TAvlTree](https://github.com/isemenkov/libpasc-algorithms/wiki/TAvlTree)
-    * [THashTable](https://github.com/isemenkov/libpasc-algorithms/wiki/THashTable)
-    * [TMultiHash](https://github.com/isemenkov/libpasc-algorithms/wiki/TMultiHash)
-    * [TOrderedSet](https://github.com/isemenkov/libpasc-algorithms/wiki/TOrderedSet)
-    * [TMinBinaryHeap](https://github.com/isemenkov/libpasc-algorithms/wiki/TMinBinaryHeap)
-    * [TMaxBinaryHeap](https://github.com/isemenkov/libpasc-algorithms/wiki/TMaxBinaryHeap)
-    * [TTrie](https://github.com/isemenkov/libpasc-algorithms/wiki/TTrie)
-    * [TQueue](https://github.com/isemenkov/libpasc-algorithms/wiki/TQueue)
-    * [TMemoryBuffer](https://github.com/isemenkov/libpasc-algorithms/wiki/TMemoryBuffer)
+    * [TArrayList](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TArrayList)
+    * [TMultiArray](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TMultiArray)
+    * [TSortedArray](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TSortedArray)
+    * [TList](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TList)
+    * [TAvlTree](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TAvlTree)
+    * [THashTable](https://github.com/LordVampir1983/libpasc-algorithms/wiki/THashTable)
+    * [TMultiHash](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TMultiHash)
+    * [TOrderedSet](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TOrderedSet)
+    * [TMinBinaryHeap](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TMinBinaryHeap)
+    * [TMaxBinaryHeap](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TMaxBinaryHeap)
+    * [TTrie](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TTrie)
+    * [TQueue](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TQueue)
+    * [TMemoryBuffer](https://github.com/LordVampir1983/libpasc-algorithms/wiki/TMemoryBuffer)
 
 ### Requirements
 
@@ -45,7 +45,7 @@ Get the sources and add the *source* directory to the project search path. For F
 
 ### Usage
 
-Clone the repository `git clone https://github.com/isemenkov/libpasc-algorithms`.
+Clone the repository `git clone https://github.com/LordVampir1983/libpasc-algorithms`.
 
 Add the unit you want to use to the `uses` clause.
 
