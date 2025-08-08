@@ -40,13 +40,13 @@ uses
 type
   generic TList<T, BinaryCompareFunctor> = class
 ```
-BinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/isemenkov/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two array items in sort and search functions.
+BinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.functor.pas) interface and used to compare two array items in sort and search functions.
 
 
 
 ### TOptionalValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/isemenkov/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise T. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalValue](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.optional.pas) wrapper, otherwise T. 
 
 ```pascal
 uses
@@ -382,7 +382,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TList values using `in` operator. Each value would present as [TList.TIterator](https://github.com/isemenkov/libpasc-algorithms/blob/master/source/container.list.pas) object.
+It is possible to iterate for TList values using `in` operator. Each value would present as [TList.TIterator](https://github.com/LordVampir1983/libpasc-algorithms/blob/master/source/container.list.pas) object.
 
 ```pascal
 uses
@@ -395,7 +395,7 @@ type
   end;
 ```
 
-[TBidirectionalIterator](https://github.com/isemenkov/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
+[TBidirectionalIterator](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to both sides.
 
 
 
@@ -640,18 +640,18 @@ end;
 
 #### TFilterEnumerator
 
-Class provides filtering enumerator by [TUnaryFunctor](https://github.com/isemenkov/pascalutils/wiki/TUnaryFunctor).
+Class provides filtering enumerator by [TUnaryFunctor](https://github.com/LordVampir1983/pascalutils/wiki/TUnaryFunctor).
 
-*More details read on* [wiki page](https://github.com/isemenkov/pascalutils/wiki/TFilterEnumerator).
+*More details read on* [wiki page](https://github.com/LordVampir1983/pascalutils/wiki/TFilterEnumerator).
 
 #### TAccumulate
 
 Accumulate iterable object data using functor.
 
-*More details read on* [wiki page](https://github.com/isemenkov/pascalutils/wiki/TAccumulate).
+*More details read on* [wiki page](https://github.com/LordVampir1983/pascalutils/wiki/TAccumulate).
 
 #### TMap
 
 Map applying the given functor to each item of a given iterable object.
 
-*More details read on* [wiki page](https://github.com/isemenkov/pascalutils/wiki/TMap).
+*More details read on* [wiki page](https://github.com/LordVampir1983/pascalutils/wiki/TMap).
