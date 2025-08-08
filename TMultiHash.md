@@ -32,7 +32,7 @@ type
   generic TMultiHash<K, V, KeyBinaryCompareFunctor, ValueBinaryCompareFunctor> = class
 ```
 
-KeyBinaryCompareFunctor and ValueBinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/isemenkov/pascalutils/wiki/TBinaryFunctor) interface and used to compare two keys.
+KeyBinaryCompareFunctor and ValueBinaryCompareFunctor is based on [utils.functor.TBinaryFunctor](https://github.com/LordVampir1983/pascalutils/wiki/TBinaryFunctor) interface and used to compare two keys.
 
 
 
@@ -49,7 +49,7 @@ type
 
 ### TOptionalMultiValue
 
-If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalMultiValue](https://github.com/isemenkov/pascalutils/wiki/TOptional) wrapper, otherwise V. 
+If macro `{$USE_OPTIONAL}` is defined, then all methods return a [TOptionalMultiValue](https://github.com/LordVampir1983/pascalutils/wiki/TOptional) wrapper, otherwise V. 
 
 ```pascal
 uses
@@ -315,7 +315,7 @@ end;
 
 ### Iterate
 
-It is possible to iterate for TMultiHash values using `in` operator. Each value would present as [TMultiHash.TIterator](https://github.com/isemenkov/libpasc-algorithms/blob/master/source/container.multihash.pas) object.
+It is possible to iterate for TMultiHash values using `in` operator. Each value would present as [TMultiHash.TIterator](https://github.com/LordVampir1983/libpasc-algorithms/blob/master/source/container.multihash.pas) object.
 
 ```pascal
 uses
@@ -329,7 +329,7 @@ type
   end;
 ```
 
-[TForwardIterator](https://github.com/isemenkov/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to forward side.
+[TForwardIterator](https://github.com/LordVampir1983/pascalutils/blob/master/source/utils.enumerate.pas) is a abstract class which provide interface for iterable object that can moves to forward side.
 
 ###### Example
 
